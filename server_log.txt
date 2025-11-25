@@ -1,0 +1,7 @@
+Server starting (Stable Mode)...
+[2025-11-25T19:09:38.976Z] Server connected and listening on Stdio.
+[2025-11-25T19:09:38.993Z] Cursor requested tool list.
+[2025-11-25T19:09:39.367Z] Cursor requested tool list.
+[2025-11-25T19:14:39.159Z] Cursor requested tool list.
+[2025-11-25T19:18:00.773Z] Tool called: add with args: {"a":5,"b":5}
+[2025-11-25T19:18:00.774Z] Calculated result: 25

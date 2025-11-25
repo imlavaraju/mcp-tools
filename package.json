@@ -1,0 +1,25 @@
+{
+  "name": "mcp-tools",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "mcp.js",
+  "scripts": {
+    "start": "node mcp.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imlavaraju/mcp-tools.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/imlavaraju/mcp-tools/issues"
+  },
+  "homepage": "https://github.com/imlavaraju/mcp-tools#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "zod": "^4.1.13"
+  }
+}
